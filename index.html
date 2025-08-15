@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things Untouched WINKED! Winged Stamp Eyeliner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #fff5f7 0%, #ffeef2 100%);
+            color: #8b5a66;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, #ffb6c1 0%, #ff69b4 100%);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(255, 105, 180, 0.3);
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Hero Image */
+        .hero-image {
+            width: 100%;
+            display: block;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            display: inline-block;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(255, 105, 180, 0.2);
+        }
+
+        /* Product Title & Description */
+        .product-header {
+            text-align: center;
+            padding: 40px 0;
+            background: white;
+            margin: 30px 0;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+            border: 2px solid #fff0f5;
+        }
+
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #ff69b4;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .product-description {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            color: #8b5a66;
+            line-height: 1.8;
+            padding: 0 20px;
+        }
+
+        .product-description p {
+            margin-bottom: 20px;
+        }
+
+        /* Benefits Section */
+        .benefits-section {
+            background: white;
+            padding: 50px 30px;
+            margin: 40px 0;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+            border: 2px solid #fff0f5;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #ff69b4;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .benefit-item {
+            background: #fff5f7;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #ffdbe6;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: #ff69b4;
+            margin-bottom: 15px;
+        }
+
+        .benefit-text {
+            font-weight: 500;
+            color: #8b5a66;
+        }
+
+        /* Product Details */
+        .product-details {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .product-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .product-image-item {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(255, 105, 180, 0.1);
+            border: 1px solid #fff0f5;
+            transition: transform 0.3s ease;
+        }
+
+        .product-image-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .product-image-item p {
+            margin-top: 10px;
+            color: #8b5a66;
+            font-size: 0.9rem;
+        }
+
+        /* Color Variants */
+        .color-variants {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .variants-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .variant-item {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(255, 105, 180, 0.1);
+            border: 1px solid #fff0f5;
+            width: 300px;
+        }
+
+        .variant-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, #ffb6c1 0%, #ff69b4 100%);
+            color: white;
+            padding: 60px 30px;
+            margin: 50px 0;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(255, 105, 180, 0.3);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        .testimonial-author {
+            font-weight: 500;
+            text-align: right;
+            font-size: 1.1rem;
+        }
+
+        /* Countdown Timer */
+        .countdown-section {
+            text-align: center;
+            background: white;
+            padding: 50px 30px;
+            margin: 50px 0;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+            border: 2px solid #fff0f5;
+        }
+
+        .countdown-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #e74c3c;
+            margin-bottom: 30px;
+        }
+
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        .countdown-item {
+            background: linear-gradient(135deg, #ffb6c1 0%, #ff69b4 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            min-width: 100px;
+            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .countdown-number {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 5px;
+        }
+
+        .countdown-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Notes */
+        .notes-section {
+            background: #fff8e1;
+            padding: 40px 30px;
+            margin: 40px 0;
+            border-radius: 25px;
+            border-left: 5px solid #ffc107;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.1);
+        }
+
+        .notes-list {
+            list-style-type: none;
+        }
+
+        .notes-list li {
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+
+        .notes-list li:before {
+            content: "✓";
+            color: #4caf50;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 1.3rem;
+        }
+
+        /* Pricing */
+        .pricing-section {
+            text-align: center;
+            background: white;
+            padding: 50px 30px;
+            margin: 50px 0;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+            border: 2px solid #fff0f5;
+        }
+
+        .promo-title {
+            font-family: 'Playfair Display', serif;
+            color: #e74c3c;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .promo-subtitle {
+            color: #8b5a66;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        .pricing-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .price-card {
+            background: linear-gradient(135deg, #fff5f7 0%, #ffeef2 100%);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            min-width: 280px;
+            border: 2px solid #ffdbe6;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+
+        .price-card:hover {
+            transform: scale(1.05);
+        }
+
+        .price-card.promo {
+            border-color: #ff69b4;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe6f0 100%);
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.2);
+        }
+
+        .price-card.promo:before {
+            content: "PROMO SPESIAL";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #e74c3c;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 3px 10px rgba(231, 76, 60, 0.3);
+        }
+
+        .product-info {
+            color: #8b5a66;
+            margin: 15px 0;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: #9e9e9e;
+            font-size: 1.3rem;
+            margin: 10px 0;
+        }
+
+        .promo-price {
+            font-size: 2.2rem;
+            color: #ff69b4;
+            font-weight: 300;
+            margin: 20px 0;
+        }
+
+        .savings {
+            color: #4caf50;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin: 15px 0;
+        }
+
+        /* Promo Image */
+        .promo-image {
+            position: relative;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .promo-image img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(255, 105, 180, 0.2);
+        }
+
+        .discount-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Order Form */
+        .order-form-section {
+            background: white;
+            padding: 50px 30px;
+            margin: 50px 0;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.15);
+            border: 2px solid #fff0f5;
+        }
+
+        .form-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #ff69b4;
+            margin-bottom: 40px;
+        }
+
+        .ooef {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #ff69b4 0%, #c71585 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 30px;
+            margin-top: 60px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .product-title {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .promo-title {
+                font-size: 1.8rem;
+            }
+
+            .countdown-item {
+                min-width: 80px;
+                padding: 15px;
+            }
+
+            .countdown-number {
+                font-size: 2rem;
+            }
+
+            .price-card {
+                padding: 30px 20px;
+                min-width: 250px;
+            }
+
+            .promo-price {
+                font-size: 1.8rem;
+            }
+
+            .pricing-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .header {
+                padding: 20px 0;
+            }
+
+            .header h1 {
+                font-size: 1.6rem;
+            }
+
+            .product-header {
+                padding: 25px 15px;
+            }
+
+            .product-title {
+                font-size: 1.6rem;
+            }
+
+            .benefits-section {
+                padding: 30px 20px;
+            }
+
+            .product-images {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .countdown-timer {
+                gap: 10px;
+            }
+
+            .countdown-item {
+                min-width: 65px;
+                padding: 12px;
+            }
+
+            .countdown-number {
+                font-size: 1.5rem;
+            }
+
+            .countdown-label {
+                font-size: 0.7rem;
+            }
+
+            .discount-badge {
+                padding: 10px 15px;
+                font-size: 0.9rem;
+                top: 10px;
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Things Untouched WINKED!</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;">Winged Stamp Eyeliner (2 IN 1)</p>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image">
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98o-lzkcfr3h5k8de9.jpg" alt="Things Untouched WINKED! Winged Stamp Eyeliner">
+        </div>
+
+        <!-- Product Title & Description -->
+        <div class="product-header">
+            <h2 class="product-title">Things Untouched WINKED! Winged Stamp Eyeliner (2 IN 1)</h2>
+            <div class="product-description">
+                <p>Be a pro for the perfect wink every time! Here's your game-changing winged eyeliner stamp, designed to effortlessly create the perfect cat eye in just two minutes. Each pen is double-sided, which features a wing stamp (one for the left eye and one for the right) as well as two precision felt tip eyeliners to finish your look.</p>
+                <p>WINKED is suitable for ALL EYE SHAPES that's great for an everyday wing that's not too small and not too large. No more time wasted on drawing wings that might look different from eye to eye and need to be redone. Get a symmetrical, consistent finish always!</p>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="benefits-section">
+            <h2 class="section-title">KEUNGGULAN PRODUK</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">💧</div>
+                    <div class="benefit-text">Waterproof</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛡️</div>
+                    <div class="benefit-text">Smudge-proof</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⏱️</div>
+                    <div class="benefit-text">Long-wearing</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⏰</div>
+                    <div class="benefit-text">Time-saving</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🤰</div>
+                    <div class="benefit-text">Pregnancy-safe</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌱</div>
+                    <div class="benefit-text">Vegan & cruelty-free</div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✨</div>
+                    <div class="benefit-text">Glides on smooth</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="product-details">
+            <h2 class="section-title">DETAIL PRODUK</h2>
+            <div class="product-images">
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98o-lzkcfr3h5k8de9.jpg" alt="Produk Utama">
+                    <p>Desain 2 in 1 yang Praktis</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r990-lzkcfr3h8dd9ba.jpg" alt="Detail Produk 2">
+                    <p>Stamp untuk Mata Kiri & Kanan</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98q-lzkcfr3h9rxpf6.jpg" alt="Detail Produk 3">
+                    <p>Felt Tip Precision</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98v-lzkcfr3hb6i52d.jpg" alt="Detail Produk 4">
+                    <p>Hasil Akhir yang Sempurna</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98s-lzkcfr3hcl2lca.jpg" alt="Detail Produk 5">
+                    <p>Kemasan Elegan</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98s-lzkcfr3hdzn18a.jpg" alt="Detail Produk 6">
+                    <p>Warna yang Intens</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98z-lzkcfr3hfe7h78.jpg" alt="Detail Produk 7">
+                    <p>Tahan Lama</p>
+                </div>
+                <div class="product-image-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98o-lzkcfr3hgsrxc1.jpg" alt="Detail Produk 8">
+                    <p>Mudah Digunakan</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Variants -->
+        <div class="color-variants">
+            <h2 class="section-title">VARIAN WARNA</h2>
+            <div class="variants-container">
+                <div class="variant-item">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98s-lzkcfr3hdzn18a.jpg" alt="Varian Warna">
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="testimonials">
+            <h2>TESTIMONI PELANGGAN</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Akhirnya nemu eyeliner yang bikin mata aku keliatan lebih tajam! Gak perlu repot-repot gambar wing lagi, tinggal stamp aja. Hasilnya selalu simetris dan tahan seharian penuh. Love it!"</p>
+                    <p class="testimonial-author">- Maya Putri, Jakarta</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Sebagai pemula makeup, ini produk yang paling membantu banget. Dulu selalu gagal bikin wing, sekarang tinggal stamp dan langsung perfect! Waterproof juga, gak luntur meski cuaca panas."</p>
+                    <p class="testimonial-author">- Dinda Aprillia, Bandung</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Produknya berkualitas banget! Desainnya unik dan sangat praktis. Cocok buat yang sibuk tapi tetap ingin tampil cantik. Harganya juga worth it untuk kualitas sebagus ini. Highly recommended!"</p>
+                    <p class="testimonial-author">- Sarah Amelia, Surabaya</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-section">
+            <h2 class="countdown-title">PROMO SPESIAL BERAKHIR DALAM:</h2>
+            <div class="countdown-timer">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">02</div>
+                    <div class="countdown-label">Hari</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">12</div>
+                    <div class="countdown-label">Jam</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">45</div>
+                    <div class="countdown-label">Menit</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">30</div>
+                    <div class="countdown-label">Detik</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notes -->
+        <div class="notes-section">
+            <h3 style="text-align: center; margin-bottom: 25px; color: #ff69b4;">INFORMASI PENTING</h3>
+            <ul class="notes-list">
+                <li>Pengiriman 2 - 4 Hari Setelah Pemesanan</li>
+                <li>Mohon Isi Alamat Dengan Lengkap</li>
+                <li>100% Product Original</li>
+            </ul>
+        </div>
+
+        <!-- Pricing -->
+        <div class="pricing-section">
+            <h2 class="promo-title">PROMO SPESIAL HARI INI</h2>
+            <p class="promo-subtitle">Dapatkan Diskon Spesial Untuk Hari Ini Saja, Harga Akan Kembali Normal Setelah:</p>
+            
+            <div class="pricing-container">
+                <div class="price-card">
+                    <div class="product-info">1 Pcs</div>
+                    <div class="original-price">Rp. 225.000</div>
+                    <div class="promo-price">Rp. 189.000</div>
+                    <div class="savings">Anda Hemat Rp. 36.000</div>
+                </div>
+                
+                <div class="price-card promo">
+                    <div class="product-info">Bundle (Hemat Lebih Banyak)</div>
+                    <div class="original-price">Rp. 265.000</div>
+                    <div class="promo-price">Rp. 223.000</div>
+                    <div class="savings">Anda Hemat Rp. 42.000</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Promo Image -->
+        <div class="promo-image">
+            <img src="https://down-id.img.susercontent.com/file/id-11134207-7r990-luon13xg7j4t1d.jpg" alt="Promo Spesial">
+            <div class="discount-badge">DISKON 16%</div>
+        </div>
+
+        <!-- Order Form -->
+        <div class="order-form-section">
+            <h2 class="form-title">FORM PEMESANAN</h2>
+            <div class="ooef">
+                <form class="orderonline-embed-form" data-username="emma" data-product-slug="cw4rdse7k" data-product-id="689f528d896e7f39f4072133" id="oo-embed-form-cw4rdse7k-6903" data-origin="orderonline">
+                    <div class="ooef-loader">
+                        <style>
+                            .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                            @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                            @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                            .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                            .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #ff69b4;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                            .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                            @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                            @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                        </style>
+                        <div aria-live="polite" role="status">
+                            <div>Loading...</div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2023 Things Untouched WINKED! Winged Stamp Eyeliner. Hak Cipta Dilindungi.</p>
+            <p>Tampil Cantik dengan Gaya yang Mudah dan Praktis</p>
+        </div>
+    </div>
+
+    <script>
+        // Countdown Timer Logic
+        function updateCountdown() {
+            const now = new Date();
+            const tomorrow = new Date(now);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            tomorrow.setHours(0, 0, 0, 0);
+            
+            const diff = tomorrow - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+        
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // Order Form Script
+        if (typeof xLogError != 'function') {
+            var xLogError = function (error) {
+                var req = new XMLHttpRequest();
+                var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                req.open('POST', 'https://api.orderonline.id/log', true);
+                req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                req.send(params);
+            };
+        }
+        
+        try {
+            if (typeof xEmbedScript != 'function') {
+                var xEmbedScript = function () {
+                    !function(w, d, e, v, id, t, s) {
+                        if (d.getElementById(id)) return;
+                        t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                        s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+                    }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                };
+            }
+            
+            if (typeof xEmbedInit != 'function') {
+                var xEmbedInit = function (w, n) {
+                    if (w.ooe) return;
+                    n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+                    if (!w._ooe) w._ooe = n;
+                    n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                };
+            }
+            
+            xEmbedInit(window);
+            ooe('setup', 'redirect', 'https://emma.orderonline.id');
+            ooe('init', '5f16831a9d8e8e4fb67472e5', '689f528d896e7f39f4072133', null, 'oo-embed-form-cw4rdse7k-6903', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":false});
+            
+            if (!window.jQuery) {
+                !function(w, d, e, v, id, t, s) {
+                    if (d.getElementById(id)) return;
+                    t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                    t.addEventListener('load', xEmbedScript);
+                    s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+                }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+            } else {
+                xEmbedScript();
+            }
+        } catch (e) {
+            xLogError(e);
+            throw e;
+        }
+    </script>
+</body>
+</html>
